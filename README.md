@@ -7,6 +7,17 @@ files and your own Bet Angel.
 
 It needs Python 3.10 or later and nothing else. The tests need `pytest`.
 
+> **Use at your own risk.** This is an unofficial tool for an undocumented
+> file format. It may be wrong, and anything you build with it can lose
+> money. Everything here is offered for noncommercial use only, with no
+> warranty, and on condition that you waive all claims for loss or damage
+> and hold harmless and indemnify the author, in both cases even where the
+> author was negligent. [TERMS.md](TERMS.md) is the full statement and is
+> what applies.
+
+To turn your rules into a Flumine strategy, see
+[CONVERTING.md](CONVERTING.md).
+
 ## The layout
 
 A `.baf` file is plain text with one value per line.
@@ -74,7 +85,7 @@ parameters. When you write code that decodes a condition, rebuild that
 description from what you decoded and compare. If they differ, the decoding
 is wrong.
 
-## Advice for a converter built on this
+## Notes for a converter built on this
 
 - Give every line a known meaning or pin it to the value you have seen.
   Stop on anything else. An unknown line may be a betting setting.
@@ -103,3 +114,22 @@ output as you would the rules themselves.
 ```bash
 python -m pytest -q
 ```
+
+## Licence and conditions of use
+
+[PolyForm Noncommercial License 1.0.0](LICENSE.md): you may use, change
+and share this for any noncommercial purpose. Commercial use is not
+allowed.
+
+All use is at your own risk and on the conditions in [TERMS.md](TERMS.md).
+In summary: there is no warranty; you waive and release every claim against
+the author for loss or damage; and you hold the author harmless and
+indemnify the author against claims, losses and costs arising from your
+use or from use by anyone you pass this to. The waiver and the indemnity
+both apply even where the author was negligent. TERMS.md is the full
+statement and prevails over this summary. By using anything in this
+repository, as TERMS.md defines use, you accept the licence and those
+conditions; if you do not, do not use it.
+
+Not affiliated with or endorsed by the makers of Bet Angel, Betfair, or
+the Flumine or betfairlightweight projects.
